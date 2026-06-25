@@ -1,0 +1,37 @@
+name: Money
+version: ${version}
+main: me.cjx.money.MoneyPlugin
+api-version: "1.26"
+author: CJX
+description: Simple player balances, transfers, and admin money management.
+depend: [CJXCore, Citizens]
+softdepend: [Reclaim]
+
+commands:
+  money:
+    description: Money balance and transfer commands.
+    usage: /money <balance|pay|admin>
+    aliases: [bal, balance, pay]
+
+permissions:
+  money.balance:
+    description: Allows players to view their own money.
+    default: true
+  money.balance.others:
+    description: Allows viewing another player's money.
+    default: op
+  money.pay:
+    description: Allows players to transfer wallet money to online or known offline players.
+    default: true
+  money.history.others:
+    description: Allows viewing another player's transaction history.
+    default: op
+  money.bank:
+    description: Allows players to use bank commands and Banker NPCs.
+    default: true
+  money.shop:
+    description: Allows players to create and use chest shops.
+    default: true
+  money.admin:
+    description: Allows admins to manage player money.
+    default: op

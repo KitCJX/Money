@@ -1,0 +1,29 @@
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+        mavenCentral()
+    }
+}
+
+plugins {
+    id "org.gradle.toolchains.foojay-resolver-convention" version "1.0.0"
+}
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        mavenCentral()
+        maven {
+            name = "papermc"
+            url = "https://repo.papermc.io/repository/maven-public/"
+        }
+        maven {
+            name = "citizens-repo"
+            url = "https://maven.citizensnpcs.co/repo"
+        }
+    }
+}
+
+rootProject.name = "Money"
+include(":CJXCore")
+project(":CJXCore").projectDir = file("../CJXCore")

@@ -1,0 +1,34 @@
+plugins {
+    id "java"
+}
+
+group = "me.cjx"
+version = "1.0.0"
+def pluginVersion = version.toString()
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(25)
+    }
+}
+
+dependencies {
+    compileOnly "io.papermc.paper:paper-api:26.2.build.31-alpha"
+    compileOnly project(":CJXCore")
+    compileOnly("net.citizensnpcs:citizens-main:2.0.43-SNAPSHOT") {
+        exclude group: "*", module: "*"
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = "UTF-8"
+    options.release = 25
+}
+
+processResources {
+    filteringCharset = "UTF-8"
+    inputs.property("version", pluginVersion)
+    filesMatching("plugin.yml") {
+        expand(version: pluginVersion)
+    }
+}

@@ -1,0 +1,38 @@
+currency-symbol: "$"
+currency-symbol-before: true
+decimal-places: 2
+initial-balance: 0.00
+max-balance: 999999999.99
+max-transfer: 1000000.00
+large-transfer-confirm-threshold: 10000.00
+large-transfer-confirm-seconds: 15
+top-limit: 10
+history-limit: 8
+max-history-entries: 1000
+save-after-command: true
+death-wallet-loss-percent: 0.10
+death-wallet-loss-max: 1000.00
+bank-interest-rate: 0.01
+bank-interest-max: 5000.00
+bank-interest-interval-minutes: 60
+bank-access-cost: 100.00
+bank-access-duration-minutes: 30
+bank-tiers:
+  starter:
+    name: "Starter"
+    upgrade-cost: 0.00
+    bank-limit: 50000.00
+    interest-cap: 500.00
+  gold:
+    name: "Gold"
+    upgrade-cost: 10000.00
+    bank-limit: 250000.00
+    interest-cap: 2500.00
+  diamond:
+    name: "Diamond"
+    upgrade-cost: 75000.00
+    bank-limit: 1000000.00
+    interest-cap: 5000.00
+banker:
+  name: "Banker"
+  citizens-skin: ""
