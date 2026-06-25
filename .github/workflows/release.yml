@@ -15,12 +15,12 @@ jobs:
 
     steps:
       - name: Checkout Money
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           path: Money
 
       - name: Checkout CJXCore
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: ${{ github.repository_owner }}/CJXCore
           path: CJXCore
